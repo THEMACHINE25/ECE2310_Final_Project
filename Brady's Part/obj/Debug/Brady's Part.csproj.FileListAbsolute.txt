@@ -1,0 +1,7 @@
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\bin\Debug\Brady's Part.exe.config
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\bin\Debug\Brady's Part.exe
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\bin\Debug\Brady's Part.pdb
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\obj\Debug\Brady's Part.csproj.AssemblyReference.cache
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\obj\Debug\Brady's Part.csproj.CoreCompileInputs.cache
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\obj\Debug\Brady's Part.exe
+C:\Users\brady\OneDrive\Documents\GitHub\ECE2310_Final_Project\Brady's Part\obj\Debug\Brady's Part.pdb
